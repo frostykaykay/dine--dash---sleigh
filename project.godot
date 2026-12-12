@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Dine, Dash & Sleigh"
-run/main_scene="res://sprite_2d.tscn"
+run/main_scene="uid://drd1jjlw6gfmw"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

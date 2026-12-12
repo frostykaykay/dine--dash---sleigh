@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://drd1jjlw6gfmw"]
+[gd_scene format=3 uid="uid://onud4q2pykpk"]
 
 [ext_resource type="Script" uid="uid://dx603cva4xlma" path="res://storefront.gd" id="1_n24as"]
 [ext_resource type="Texture2D" uid="uid://bu3i3xp3tgp5x" path="res://Background (1).png" id="1_q2iac"]

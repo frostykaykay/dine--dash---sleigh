@@ -43,8 +43,8 @@ scale = Vector2(1, 1.0029585)
 texture = ExtResource("3_p4mh2")
 
 [node name="sprite_play_light" type="Sprite2D" parent="play_sign" unique_id=817376238]
-position = Vector2(93.33335, 1013.3333)
-scale = Vector2(0.86956525, 0.76530635)
+position = Vector2(80.00001, 996.66675)
+scale = Vector2(0.86956525, 0.8248295)
 texture = ExtResource("4_n24as")
 centered = false
 
@@ -93,6 +93,7 @@ polygon = PackedVector2Array(-13, -14, 4, -21, 37, -22, 58, -26, 79, -27, 95, -2
 texture = ExtResource("7_0glcs")
 centered = false
 
+[connection signal="input_event" from="play_sign" to="." method="_on_play_sign_input_event"]
 [connection signal="mouse_entered" from="play_sign" to="." method="_on_play_sign_mouse_entered"]
 [connection signal="mouse_exited" from="play_sign" to="." method="_on_play_sign_mouse_exited"]
 [connection signal="mouse_entered" from="context_sign" to="." method="_on_context_sign_mouse_entered"]

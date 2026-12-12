@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://qclrfq54chs4"]
+
+[ext_resource type="Texture2D" uid="uid://dltgd3440snhb" path="res://Diner bg (1).png" id="1_5n3qp"]
+[ext_resource type="Script" uid="uid://bqm5cfrwhgt" path="res://diner.gd" id="1_dfvbq"]
+[ext_resource type="Texture2D" uid="uid://codhqhj8h6yf5" path="res://Hat.png" id="2_rni2y"]
+[ext_resource type="AudioStream" uid="uid://cg7phxxgsurl5" path="res://quack.mp3" id="3_mrcc7"]
+[ext_resource type="Texture2D" uid="uid://bmb1i3u0m03vt" path="res://Max (1).png" id="4_1acga"]
+
+[node name="diner" type="Node2D" unique_id=301517634]
+script = ExtResource("1_dfvbq")
+
+[node name="diner_area" type="Area2D" parent="." unique_id=1872787625]
+
+[node name="diner_bg" type="Sprite2D" parent="diner_area" unique_id=747325033]
+position = Vector2(576, 324.00006)
+scale = Vector2(0.29999995, 0.3)
+texture = ExtResource("1_5n3qp")
+
+[node name="duck" type="CollisionPolygon2D" parent="diner_area" unique_id=337095192]
+position = Vector2(318, 584)
+scale = Vector2(0.29999995, 0.3)
+polygon = PackedVector2Array(0, 0, 6.666626, 16.666626, 13.333252, 26.666626, 23.333252, 33.333374, 33.333252, 36.666626, 36.666626, 40, 53.333252, 106.666626, 66.666626, 129.99988, 80, 126.666626, 80, 159.99988, 86.666626, 163.33337, 96.666626, 156.66663, 130, 136.66663, 116.666626, 116.666626, 120, 103.333374, 133.33337, 86.666626, 126.666626, 76.666626, 120, 76.666626, 116.666626, 36.666626, 110, 3.333374, 96.666626, -26.666626, 113.33325, 6.666626, 136.66663, 20, 163.33337, 40, 213.33337, 56.666626, 216.66663, 50, 226.66663, 46.666626, 226.66663, 63.333374, 233.33337, 60, 253.33337, 36.666626, 260, 20, 250, 13.333374, 256.66663, 6.666626, 246.66663, -10, 180, -50, 156.66663, -60, 123.333374, -70, 106.666626, -73.333374, 96.666626, -63.333374, 96.666626, -50, 86.666626, -46.666626, 63.333252, -43.333374, 46.666626, -40, 43.333252, -33.333374, 30, -30, 23.333252, -20, 6.666626, -13.333374, 0, -13.333374, 0, -6.666626)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="diner_area" unique_id=1371736230]
+stream = ExtResource("3_mrcc7")
+
+[node name="christmas_hat" type="Area2D" parent="." unique_id=2052661773]
+
+[node name="hat_sprite" type="Sprite2D" parent="christmas_hat" unique_id=1616577802]
+position = Vector2(318, 84.99999)
+scale = Vector2(0.34745753, 0.29226622)
+texture = ExtResource("2_rni2y")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="christmas_hat" unique_id=923752782]
+position = Vector2(297, 48)
+polygon = PackedVector2Array(0, 10, 3, 15, 3, 24, 0, 31, -5, 48, -9, 63, -9, 68, -12, 76, -15, 83, -13, 87, -12, 89, 12, 92, 26, 91, 39, 88, 52, 79, 53, 76, 51, 72, 50, 64, 47, 56, 45, 50, 42, 41, 33, 24, 29, 16, 35, 13, 39, 7, 42, 1, 42, -4, 41, -8, 38, -11, 34, -16, 30, -18, 25, -18, 16, -18, 7, -14, 2, -10, -1, -6, -1, -1, -1, 5, 0, 10)
+
+[node name="max_face" type="Area2D" parent="." unique_id=1598460900]
+
+[node name="max_sprite" type="Sprite2D" parent="max_face" unique_id=1090909309]
+position = Vector2(630, 99.00001)
+scale = Vector2(0.271978, 0.26919723)
+texture = ExtResource("4_1acga")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="max_face" unique_id=1567573884]
+position = Vector2(583, 51)
+polygon = PackedVector2Array(0, 0, 0, 0, -5, 3, -7, 8, -8, 12, -12, 18, -12, 20, -19, 32, -13, 34, -14, 39, -13, 48, -15, 52, -18, 55, -25, 69, -12, 69, -7, 75, -4, 88, -4, 90, 1, 93, 4, 96, 6, 100, 6, 105, 9, 108, 12, 108, 12, 112, 14, 117, 15, 120, 21, 115, 30, 115, 35, 114, 38, 115, 39, 117, 42, 117, 45, 117, 47, 112, 50, 114, 55, 114, 64, 108, 65, 107, 65, 111, 67, 110, 68, 110, 68, 117, 71, 118, 75, 116, 80, 111, 85, 109, 91, 104, 98, 97, 102, 90, 102, 79, 111, 82, 113, 76, 111, 66, 108, 58, 107, 56, 109, 50, 112, 49, 113, 41, 104, 35, 102, 29, 101, 15, 99, 10, 104, 5, 105, -2, 96, -2, 91, -8, 88, -10, 77, -19, 66, -21, 57, -21, 49, -18, 47, -17, 44, -21, 29, -22, 18, -18, 7, -10, 3, -5, 0, -3, 0, -1)
+
+[connection signal="mouse_entered" from="diner_area" to="." method="_on_diner_area_mouse_entered"]
+[connection signal="mouse_exited" from="diner_area" to="." method="_on_diner_area_mouse_exited"]
+[connection signal="mouse_entered" from="christmas_hat" to="." method="_on_christmas_hat_mouse_entered"]
+[connection signal="mouse_exited" from="christmas_hat" to="." method="_on_christmas_hat_mouse_exited"]
+[connection signal="input_event" from="max_face" to="." method="_on_max_face_input_event"]
+[connection signal="mouse_entered" from="max_face" to="." method="_on_max_face_mouse_entered"]
+[connection signal="mouse_exited" from="max_face" to="." method="_on_max_face_mouse_exited"]

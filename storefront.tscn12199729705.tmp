@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://drd1jjlw6gfmw"]
+
+[ext_resource type="Script" uid="uid://dx603cva4xlma" path="res://storefront.gd" id="1_n24as"]
+[ext_resource type="Texture2D" uid="uid://bu3i3xp3tgp5x" path="res://Background (1).png" id="1_q2iac"]
+[ext_resource type="Texture2D" uid="uid://dqj78a1ttgcau" path="res://Shop (1).png" id="2_20w77"]
+[ext_resource type="Texture2D" uid="uid://b64duk4yo1ekr" path="res://Play button.png" id="3_p4mh2"]
+[ext_resource type="Texture2D" uid="uid://dc4a4ug88ha2s" path="res://Context button.png" id="4_mk5ki"]
+[ext_resource type="Texture2D" uid="uid://cho73ls0x08ey" path="res://Bush back.png" id="5_mk5ki"]
+[ext_resource type="Texture2D" uid="uid://dk8uddr4uba3w" path="res://Bens.png" id="6_n24as"]
+[ext_resource type="Texture2D" uid="uid://0b3tacecpf0w" path="res://Bush front (1).png" id="7_0glcs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_prjru"]
+size = Vector2(371.07562, 127.74087)
+
+[node name="Storefront" type="Node2D" unique_id=350797382]
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_n24as")
+scale_on_hover = null
+animation_duration = null
+
+[node name="background" type="Sprite2D" parent="." unique_id=1927825690]
+texture = ExtResource("1_q2iac")
+centered = false
+
+[node name="store" type="Sprite2D" parent="." unique_id=375156434]
+texture = ExtResource("2_20w77")
+centered = false
+
+[node name="play_sign" type="Area2D" parent="." unique_id=1162207569]
+
+[node name="sprite_play" type="Sprite2D" parent="play_sign" unique_id=817376238]
+texture = ExtResource("3_p4mh2")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="play_sign" unique_id=1125755332]
+position = Vector2(350.00003, 1170.0001)
+rotation = -0.2494734
+shape = SubResource("RectangleShape2D_prjru")
+
+[node name="context sign" type="Area2D" parent="." unique_id=1039295360]
+
+[node name="sprite context" type="Sprite2D" parent="context sign" unique_id=886136842]
+texture = ExtResource("4_mk5ki")
+centered = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="context sign" unique_id=1805661153]
+position = Vector2(796, 1500)
+rotation = 1.950814
+polygon = PackedVector2Array(-16.89209, -12.635498, -9.502197, -314.94397, 132.37463, -326.38776, 156.44604, -185.2475, 339.35217, -177.54462, 369.60852, -153.01807, 365.49927, -103.99646, 170.52057, -106.8772, 166.9375, 5.466736, -18.762573, 15.032166)
+
+[node name="back bush" type="Sprite2D" parent="." unique_id=1323192734]
+texture = ExtResource("5_mk5ki")
+centered = false
+
+[node name="bens" type="Area2D" parent="." unique_id=28106427]
+
+[node name="sprite bens" type="Sprite2D" parent="bens" unique_id=1788021171]
+texture = ExtResource("6_n24as")
+centered = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="bens" unique_id=1290789269]
+position = Vector2(2964, 1822)
+polygon = PackedVector2Array(-13, -14, 4, -21, 37, -22, 58, -26, 79, -27, 95, -27, 112, -20, 123, -11, 130, -4, 137, 10, 136, 192, 124, 202, 71, 179, 31, 173, -6, 174, -16, 126, -13, 90, -15, 45, -14, 11, -14, -1)
+
+[node name="bush front" type="Sprite2D" parent="." unique_id=864550661]
+texture = ExtResource("7_0glcs")
+centered = false
+
+[connection signal="mouse_entered" from="play_sign" to="." method="_on_play_sign_mouse_entered"]
+[connection signal="mouse_exited" from="play_sign" to="." method="_on_play_sign_mouse_exited"]
+[connection signal="mouse_entered" from="context sign" to="." method="_on_context_sign_mouse_entered"]
+[connection signal="mouse_exited" from="context sign" to="." method="_on_context_sign_mouse_exited"]
+[connection signal="mouse_entered" from="bens" to="." method="_on_bens_mouse_entered"]
+[connection signal="mouse_exited" from="bens" to="." method="_on_bens_mouse_exited"]

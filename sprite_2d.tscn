@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bng63spfffhun"]
+
+[ext_resource type="Texture2D" uid="uid://bu3i3xp3tgp5x" path="res://Background (1).png" id="1_i1wwn"]
+[ext_resource type="Texture2D" uid="uid://dqj78a1ttgcau" path="res://Shop (1).png" id="2_51p13"]
+[ext_resource type="Texture2D" uid="uid://0b3tacecpf0w" path="res://Bush front (1).png" id="3_lk3y4"]
+[ext_resource type="Texture2D" uid="uid://cho73ls0x08ey" path="res://Bush back.png" id="4_q2pai"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1559235654]
+position = Vector2(3065.7505, 2477.2498)
+scale = Vector2(3.3225257, 3.5090275)
+texture = ExtResource("1_i1wwn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1101994192]
+texture = ExtResource("2_51p13")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1251232176]
+texture = ExtResource("3_lk3y4")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Sprite2D2" unique_id=185161014]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("4_q2pai")

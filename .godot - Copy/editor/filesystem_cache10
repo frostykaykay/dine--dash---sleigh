@@ -1,0 +1,27 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1797081479
+Background (1).png::CompressedTexture2D::3848537104245847279::1796840750::1796841254::1::::<><><>0<>0<>05be0c20107bddfd9455e34615085e16<>res://.godot/imported/Background (1).png-756208fdc852c436ddd113e00c72c004.ctex::
+Bens.png::CompressedTexture2D::7930494835756763382::1796937081::1796937100::1::::<><><>0<>0<>fb3f5fb1b498bdc553fab52b5bbbf6cc<>res://.godot/imported/Bens.png-0c932a2a5e671b44ac3d829b3f8381fe.ctex::
+Bush back.png::CompressedTexture2D::5295058114138102908::1796840857::1796841254::1::::<><><>0<>0<>b96d9e988cd1e3be714ea896dc400be4<>res://.godot/imported/Bush back.png-968bf59bb3f7a17466e47f60fb1b8279.ctex::
+Bush front (1).png::CompressedTexture2D::1758519477861142804::1796840874::1796841253::1::::<><><>0<>0<>4cfcf064dd0de3a7112647a134dfd444<>res://.godot/imported/Bush front (1).png-81c167f6f4738fef580992ee648a07ea.ctex::
+Context button - Copy.png::CompressedTexture2D::6174039216027319316::1796936729::1796936863::1::::<><><>0<>0<>7703648ebdb1a1a3eaaca073aa241e8b<>res://.godot/imported/Context button - Copy.png-40058a55f51587e52916e91036d72c09.ctex::
+Context button.png::CompressedTexture2D::1110684448588469182::1796936729::1796936863::1::::<><><>0<>0<>b98393d3ed758af98884380d942d4984<>res://.godot/imported/Context button.png-e50c5cbcf89d7c0a494bb7f7d9ad1e71.ctex::
+Context glow sign.png::CompressedTexture2D::4075455978468238946::1796941547::1796941616::1::::<><><>0<>0<>ec1d52f2b5015bfe1caec118caa1db51<>res://.godot/imported/Context glow sign.png-0c5f1e5fe561d7e8f9a5187adbd2b7d3.ctex::
+Context light.png::CompressedTexture2D::5075720619834203589::1796941518::1796941616::1::::<><><>0<>0<>fce141da1476e48aa4baf0e06975272a<>res://.godot/imported/Context light.png-f913da985d88769d24b22329f41f23f6.ctex::
+icon.svg::CompressedTexture2D::2190878705143852143::1796841206::1796841209::1::::<><><>0<>0<>f30bcc94bcd27e39cd1541d98401dc2f<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+Play button.png::CompressedTexture2D::4622360229339251045::1796936216::1796936239::1::::<><><>0<>0<>a55d6d52adb9ef13044a6ac311c21ae7<>res://.godot/imported/Play button.png-f44f31a11ab3e1b519a914f74aaf99a1.ctex::
+Play glow sign.png::CompressedTexture2D::6219681797671597337::1796941479::1796941616::1::::<><><>0<>0<>6505e8ec8c2004c94371cce9fd8f9559<>res://.godot/imported/Play glow sign.png-a29b4c3e3e7fd958f75836134dff13fe.ctex::
+Play light.png::CompressedTexture2D::5545077063310090444::1796941363::1796941618::1::::<><><>0<>0<>0c21d89deef979d9b9164422b0877d66<>res://.godot/imported/Play light.png-be68ff75013ba5cf91c675d6a5308e50.ctex::
+Shop (1).png::CompressedTexture2D::8302864865095564124::1796840766::1796841255::1::::<><><>0<>0<>971d46c5a0aeca448969fe622e1b9709<>res://.godot/imported/Shop (1).png-6163ace937db3ba069f2a8c59fca5976.ctex::
+sprite_2d.tscn::PackedScene::3313195115343411113::1796842223::0::1::::<><><>0<>0<><>::uid://bu3i3xp3tgp5x::::res://Background (1).png<>uid://dqj78a1ttgcau::::res://Shop (1).png<>uid://0b3tacecpf0w::::res://Bush front (1).png<>uid://cho73ls0x08ey::::res://Bush back.png
+storefront.gd::GDScript::8839169229705663628::1797078903::0::1::::<>Node2D<><>0<>0<><>::
+storefront.gdshader::Shader::7549707170428269006::1796940198::0::1::::<><><>0<>0<><>::
+storefront.tscn::PackedScene::8360260730889352802::1797078041::0::1::::<><><>0<>0<><>::uid://dx603cva4xlma::::res://storefront.gd<>uid://bu3i3xp3tgp5x::::res://Background (1).png<>uid://dqj78a1ttgcau::::res://Shop (1).png<>uid://b64duk4yo1ekr::::res://Play button.png<>uid://bycgfug3pbku1::::res://Context glow sign.png<>uid://cuu4irtxgu1ej::::res://Play glow sign.png<>uid://cho73ls0x08ey::::res://Bush back.png<>uid://ct70r2tnaqo1i::::res://Context button - Copy.png<>uid://clacuydsv5edw::::res://Play light.png<>uid://dk8uddr4uba3w::::res://Bens.png<>uid://0b3tacecpf0w::::res://Bush front (1).png<>uid://cekym24bub66d::::res://Context light.png
+::res://addons/::1796921291
+::res://addons/godot_super-wakatime/::1797081448
+api_key_prompt.tscn::PackedScene::3919262858641749045::1796921291::0::1::::<><><>0<>0<><>::
+counter.tscn::PackedScene::6849360014225833986::1796921291::0::1::::<><><>0<>0<><>::
+godot_super-wakatime.gd::GDScript::6277149880384411866::1796921291::0::1::::<>EditorPlugin<><>0<>1<><>::
+plugin.cfg::TextFile::-1::1796921291::0::1::::<><><>0<>0<><>::
+README.md::TextFile::-1::1796921291::0::1::::<><><>0<>0<><>::
+utils.gd::GDScript::5251015809120159908::1796921291::0::1::::<>RefCounted<><>0<>0<><>::

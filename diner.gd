@@ -16,10 +16,16 @@ var max_start_scale: Vector2
 
 @onready var music_open = $diner_area/open_music
 
+@onready var alex: Area2D = $alex_area/alex_d
+
+@onready var areay: Area2D = $diner_area/areayes
+
 func _ready() -> void:
 	hat_start_scale = hat.scale
 	max_start_scale = maxter.scale
 	music_open.play()
+	alex.visible = false
+	
 
 
 func _reset_tween() -> void:

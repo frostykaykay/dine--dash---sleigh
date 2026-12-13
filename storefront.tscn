@@ -13,6 +13,9 @@
 [ext_resource type="Texture2D" uid="uid://0b3tacecpf0w" path="res://Bush front (1).png" id="7_0glcs"]
 [ext_resource type="Texture2D" uid="uid://cekym24bub66d" path="res://Context light.png" id="10_2jlvh"]
 [ext_resource type="AudioStream" uid="uid://ce2uartf3p1gr" path="res://bfcmusic-christmas-party-time-249613.mp3" id="13_2jlvh"]
+[ext_resource type="Texture2D" uid="uid://cowe5i465x6eb" path="res://Context sheet.png" id="14_rqowu"]
+[ext_resource type="Texture2D" uid="uid://dunpdcafbwxau" path="res://Thumb tack.png" id="15_4ukw4"]
+[ext_resource type="Texture2D" uid="uid://bs2t6ei8e1pe7" path="res://1 egg.png" id="16_4ukw4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_prjru"]
 size = Vector2(371.07562, 127.74087)
@@ -99,10 +102,40 @@ centered = false
 [node name="open_music" type="AudioStreamPlayer" parent="opennn" unique_id=174749715]
 stream = ExtResource("13_2jlvh")
 
+[node name="Area2D" type="Area2D" parent="." unique_id=1520272154]
+
+[node name="context_sheet" type="Sprite2D" parent="Area2D" unique_id=270435801]
+position = Vector2(1840, 976.6666)
+scale = Vector2(0.91493046, 0.91666657)
+texture = ExtResource("14_rqowu")
+
+[node name="thumb_tack" type="Sprite2D" parent="Area2D" unique_id=1268714823]
+position = Vector2(2533.3333, 300)
+texture = ExtResource("15_4ukw4")
+
+[node name="cont_shape" type="CollisionPolygon2D" parent="Area2D" unique_id=1247299335]
+position = Vector2(1136.6666, 586.6666)
+scale = Vector2(0.82256836, 1)
+polygon = PackedVector2Array(3.333313, -10, 53.333313, -63.333374, 446.6667, -166.66669, 753.3333, -236.66669, 1476.6667, -376.6667, 1733.3333, -473.33334, 1910, -366.6667, 2010, -226.66669, 2026.6667, -16.666687, 2070, 206.66663, 2120, 686.6666, 2000, 820, 1730, 940, 1350, 1023.33325, 726.6667, 1146.6666, 316.6667, 1213.3333, 143.33331, 1146.6666, 60, 733.33325, -3.333313, 430, -73.33331, 163.33331, -56.666687, 36.666626, -3.333313, 3.333313)
+
+[node name="easter_egg" type="Area2D" parent="." unique_id=647393015]
+
+[node name="egg" type="Sprite2D" parent="easter_egg" unique_id=1227801852]
+position = Vector2(1663.3334, 999.99994)
+texture = ExtResource("16_4ukw4")
+
+[node name="egg_shape" type="CollisionPolygon2D" parent="easter_egg" unique_id=954661200]
+position = Vector2(1533.3333, 399.99997)
+polygon = PackedVector2Array(3.333374, -16.666656, 80, -56.666656, 166.66675, -59.99997, 280, 20.00003, 380, 200.00003, 466.66675, 376.66666, 493.33337, 516.6666, 540, 946.6666, 483.33337, 1160, 286.66675, 1226.6666, -10, 1236.6666, -196.66663, 1140, -313.33325, 940, -333.33325, 716.6666, -236.66663, 336.66666, -76.666626, 66.66669, -13.333252, 3.3333435)
+
 [connection signal="input_event" from="play_sign" to="." method="_on_play_sign_input_event"]
 [connection signal="mouse_entered" from="play_sign" to="." method="_on_play_sign_mouse_entered"]
 [connection signal="mouse_exited" from="play_sign" to="." method="_on_play_sign_mouse_exited"]
+[connection signal="input_event" from="context_sign" to="." method="_on_context_sign_input_event"]
 [connection signal="mouse_entered" from="context_sign" to="." method="_on_context_sign_mouse_entered"]
 [connection signal="mouse_exited" from="context_sign" to="." method="_on_context_sign_mouse_exited"]
+[connection signal="input_event" from="bens" to="." method="_on_bens_input_event"]
 [connection signal="mouse_entered" from="bens" to="." method="_on_bens_mouse_entered"]
 [connection signal="mouse_exited" from="bens" to="." method="_on_bens_mouse_exited"]
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="input_event" from="easter_egg" to="." method="_on_easter_egg_input_event"]

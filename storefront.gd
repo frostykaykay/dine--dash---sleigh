@@ -28,6 +28,10 @@ var context_start_scale: Vector2
 
 @onready var music_open = $opennn/open_music
 
+@onready var sheet_context: Sprite2D = $Area2D/context_sheet
+@onready var tack_thumb: Sprite2D = $Area2D/thumb_tack
+
+@onready var egg_1: Sprite2D = $easter_egg/egg
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -40,6 +44,9 @@ func _ready() -> void:
 	context_light_start_scale = context_light.scale
 	context_light.modulate.a = 0.0
 	glow_context.visible = false
+	sheet_context.visible = false
+	tack_thumb.visible = false
+	egg_1.visible = false
 	
 	
 #play hover effect mouse entered
@@ -121,3 +128,25 @@ func reset_tween():
 func _on_play_sign_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		get_tree().change_scene_to_file("res://diner.tscn")
+
+
+func _on_context_sign_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+		sheet_context.visible = true
+		tack_thumb.visible = true
+
+
+func _on_area_2d_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+		sheet_context.visible = false
+		tack_thumb.visible = false
+
+
+func _on_bens_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+		egg_1.visible = true
+
+
+func _on_easter_egg_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+		egg_1.visible = false

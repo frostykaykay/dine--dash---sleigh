@@ -22,13 +22,16 @@ var play_start_scale: Vector2
 var context_light_start_scale: Vector2
 var context_start_scale: Vector2
 
+
 #variables for bens:
 @onready var bens_sprite = $bens/sprite_bens
 
+@onready var music_open = $opennn/open_music
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	music_open.play()
 	play_start_scale = play_sprite.scale
 	play_light_start_scale = play_light.scale
 	play_light.modulate.a = 0.0

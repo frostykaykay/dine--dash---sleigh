@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://dk8uddr4uba3w" path="res://Bens.png" id="6_n24as"]
 [ext_resource type="Texture2D" uid="uid://0b3tacecpf0w" path="res://Bush front (1).png" id="7_0glcs"]
 [ext_resource type="Texture2D" uid="uid://cekym24bub66d" path="res://Context light.png" id="10_2jlvh"]
+[ext_resource type="AudioStream" uid="uid://ce2uartf3p1gr" path="res://bfcmusic-christmas-party-time-249613.mp3" id="13_2jlvh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_prjru"]
 size = Vector2(371.07562, 127.74087)
@@ -92,6 +93,11 @@ polygon = PackedVector2Array(-13, -14, 4, -21, 37, -22, 58, -26, 79, -27, 95, -2
 [node name="bush front" type="Sprite2D" parent="." unique_id=864550661]
 texture = ExtResource("7_0glcs")
 centered = false
+
+[node name="opennn" type="Area2D" parent="." unique_id=918139618]
+
+[node name="open_music" type="AudioStreamPlayer" parent="opennn" unique_id=174749715]
+stream = ExtResource("13_2jlvh")
 
 [connection signal="input_event" from="play_sign" to="." method="_on_play_sign_input_event"]
 [connection signal="mouse_entered" from="play_sign" to="." method="_on_play_sign_mouse_entered"]

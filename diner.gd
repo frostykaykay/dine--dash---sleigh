@@ -14,9 +14,12 @@ var max_start_scale: Vector2
 
 @onready var quack = $diner_area/AudioStreamPlayer
 
+@onready var music_open = $diner_area/open_music
+
 func _ready() -> void:
 	hat_start_scale = hat.scale
 	max_start_scale = maxter.scale
+	music_open.play()
 
 
 func _reset_tween() -> void:

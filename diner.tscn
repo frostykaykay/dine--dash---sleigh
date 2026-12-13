@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://codhqhj8h6yf5" path="res://Hat.png" id="2_rni2y"]
 [ext_resource type="AudioStream" uid="uid://cg7phxxgsurl5" path="res://quack.mp3" id="3_mrcc7"]
 [ext_resource type="Texture2D" uid="uid://bmb1i3u0m03vt" path="res://Max (1).png" id="4_1acga"]
+[ext_resource type="AudioStream" uid="uid://ce2uartf3p1gr" path="res://bfcmusic-christmas-party-time-249613.mp3" id="4_ajhu4"]
 
 [node name="diner" type="Node2D" unique_id=301517634]
 script = ExtResource("1_dfvbq")
@@ -23,6 +24,9 @@ polygon = PackedVector2Array(0, 0, 6.666626, 16.666626, 13.333252, 26.666626, 23
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="diner_area" unique_id=1371736230]
 stream = ExtResource("3_mrcc7")
+
+[node name="open_music" type="AudioStreamPlayer2D" parent="diner_area" unique_id=1510897580]
+stream = ExtResource("4_ajhu4")
 
 [node name="christmas_hat" type="Area2D" parent="." unique_id=2052661773]
 
@@ -45,6 +49,8 @@ texture = ExtResource("4_1acga")
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="max_face" unique_id=1567573884]
 position = Vector2(583, 51)
 polygon = PackedVector2Array(0, 0, 0, 0, -5, 3, -7, 8, -8, 12, -12, 18, -12, 20, -19, 32, -13, 34, -14, 39, -13, 48, -15, 52, -18, 55, -25, 69, -12, 69, -7, 75, -4, 88, -4, 90, 1, 93, 4, 96, 6, 100, 6, 105, 9, 108, 12, 108, 12, 112, 14, 117, 15, 120, 21, 115, 30, 115, 35, 114, 38, 115, 39, 117, 42, 117, 45, 117, 47, 112, 50, 114, 55, 114, 64, 108, 65, 107, 65, 111, 67, 110, 68, 110, 68, 117, 71, 118, 75, 116, 80, 111, 85, 109, 91, 104, 98, 97, 102, 90, 102, 79, 111, 82, 113, 76, 111, 66, 108, 58, 107, 56, 109, 50, 112, 49, 113, 41, 104, 35, 102, 29, 101, 15, 99, 10, 104, 5, 105, -2, 96, -2, 91, -8, 88, -10, 77, -19, 66, -21, 57, -21, 49, -18, 47, -17, 44, -21, 29, -22, 18, -18, 7, -10, 3, -5, 0, -3, 0, -1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1165196151]
 
 [connection signal="mouse_entered" from="diner_area" to="." method="_on_diner_area_mouse_entered"]
 [connection signal="mouse_exited" from="diner_area" to="." method="_on_diner_area_mouse_exited"]
